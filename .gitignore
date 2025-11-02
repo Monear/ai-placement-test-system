@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Test directories (contain student data)
+TEST_*/
+EXAMPLE_TEST_*/
+AF_*/
+*_Sem*/
+
+# Exclude example from gitignore
+!EXAMPLE_TEST_Sem1_2025/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.pdf
+*.xlsx
+*.csv
+word_documents/
+
+# Logs
+*.log
